@@ -359,3 +359,11 @@ button {
 .paper-panel { background-color: #fffaf1 !important; color: #171512 !important; }
 .green-archive { background-color: #213b2a !important; color: #fffaf1 !important; }
 .blush-archive { background-color: #f3c6d3 !important; color: #171512 !important; }
+
+@media (prefers-color-scheme: dark) {
+  .binder-page, .paper-panel { background-color: #171512 !important; color: #fffaf1 !important; }
+  .binder-page h1, .binder-page h2, .binder-page label, .binder-page p, .paper-panel h1, .paper-panel h2, .paper-panel p { color: #fffaf1 !important; }
+  .green-archive { background-color: #102719 !important; color: #fffaf1 !important; }
+  .green-archive h1, .green-archive h2, .green-archive p { color: #fffaf1 !important; }
+  .field { color: #fffaf1 !important; }
+}
