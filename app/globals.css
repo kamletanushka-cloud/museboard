@@ -379,3 +379,5 @@ button {
   .green-archive h1, .green-archive h2 { color: #b3122f !important; }
   .green-archive p, .green-archive .archive-label, .green-archive span { color: #3d2c1e !important; }
 }
+
+.field::placeholder { color: #6f675d; opacity: 1; }
