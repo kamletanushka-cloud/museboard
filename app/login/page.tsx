@@ -6,11 +6,11 @@ export default function LoginPage() {
     <main className="min-h-screen pb-20">
       <Nav />
 
-      <section className="mx-auto grid max-w-6xl gap-8 px-4 pt-12 sm:px-6 lg:grid-cols-[0.9fr_1fr] lg:px-8">
-        <div className="binder-page rounded-[2rem] p-8 pl-16 sm:p-12 sm:pl-20">
+      <section className="mx-auto grid max-w-6xl gap-6 px-4 pt-8 sm:gap-8 sm:px-6 sm:pt-12 lg:grid-cols-[0.9fr_1fr] lg:px-8">
+        <div className="binder-page rounded-[2rem] p-6 pl-12 text-[#171512] sm:p-12 sm:pl-20">
           <div className="binder-holes" />
           <p className="archive-label text-[#b3122f]">Returning curator</p>
-          <h1 className="font-serif-display mt-3 text-5xl font-black">
+          <h1 className="font-serif-display mt-3 text-4xl font-black text-[#171512] sm:text-5xl">
             Welcome back
           </h1>
           <p className="mb-8 mt-3 leading-7 text-[#6f675d]">
@@ -20,9 +20,9 @@ export default function LoginPage() {
           <AuthForm mode="login" />
         </div>
 
-        <div className="blush-archive relative overflow-hidden rounded-[2rem] p-8 sm:p-12">
+        <div className="blush-archive relative overflow-hidden rounded-[2rem] p-6 text-[#171512] sm:p-12">
           <p className="archive-label">Selected work · Since 2026</p>
-          <h2 className="font-serif-display mt-6 text-6xl font-black leading-[0.92] sm:text-7xl">
+          <h2 className="font-serif-display mt-6 text-5xl font-black leading-[0.92] text-[#171512] sm:text-7xl">
             WORK/
             <span className="red-script font-normal">Archive</span>
           </h2>

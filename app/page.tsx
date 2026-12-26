@@ -55,7 +55,7 @@ export default async function Home({
 
       <section className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
         <div className="fade-up grid gap-8 lg:grid-cols-[1.15fr_0.85fr]">
-          <div className="paper-panel relative overflow-hidden rounded-[2rem] p-7 sm:p-12">
+          <div className="paper-panel relative overflow-hidden rounded-[2rem] p-6 sm:p-12">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="archive-label text-[#b3122f]">
                 Fashion editorial · Digital archive
@@ -67,7 +67,7 @@ export default async function Home({
               Collect what your eye keeps returning to.
             </h1>
 
-            <p className="chrome-script font-script-display mt-2 text-[5.5rem] leading-[0.9] sm:text-[9rem]">
+            <p className="chrome-script font-script-display mt-2 whitespace-nowrap text-[4rem] leading-[0.95] min-[420px]:text-[4.75rem] sm:text-[9rem]">
               Museboard
             </p>
 
@@ -159,7 +159,7 @@ export default async function Home({
         </div>
       </section>
             <section className="mx-auto mt-10 max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="binder-page p-7 sm:p-10">
+        <div className="binder-page p-6 pl-12 sm:p-10">
           <div className="binder-holes" />
 
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
@@ -167,7 +167,7 @@ export default async function Home({
               <p className="archive-label text-[#b3122f]">
                 Archive index / 001
               </p>
-              <h2 className="font-serif-display mt-3 text-5xl font-black leading-none">
+              <h2 className="font-serif-display mt-3 text-4xl font-black leading-none text-[#171512] sm:text-5xl">
                 Selected
                 <br />
                 Muses
@@ -216,7 +216,7 @@ export default async function Home({
                 })}
               </div>
 
-              <p className="archive-label mt-6">
+              <p className="archive-label mt-6 text-[#171512]">
                 Showing {pieces.length} of {allPieces.length} public pieces
               </p>
             </div>

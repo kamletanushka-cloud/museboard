@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: only light;
   --paper: #f6f0e6;
   --paper-2: #fffaf1;
   --ink: #171512;
@@ -19,6 +20,8 @@
 
 html {
   scroll-behavior: smooth;
+  background: var(--paper);
+  color-scheme: only light;
 }
 
 body {
@@ -90,6 +93,7 @@ button {
 }
 
 .paper-panel {
+  color: var(--ink);
   background: rgba(255, 250, 241, 0.92);
   border: 1px solid var(--line);
   box-shadow: 0 24px 60px rgba(33, 28, 20, 0.12);
@@ -118,6 +122,7 @@ button {
 
 .binder-page {
   position: relative;
+  color: var(--ink);
   background:
     linear-gradient(90deg, rgba(179, 18, 47, 0.12) 0 1px, transparent 1px),
     var(--paper-2);
@@ -305,6 +310,7 @@ button {
 }
 
 .blush-archive {
+  color: var(--ink);
   background:
     radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.72), transparent 22rem),
     linear-gradient(145deg, #f7d7df, #f3c6d3 55%, #e7aebf);

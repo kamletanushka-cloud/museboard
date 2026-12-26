@@ -15,7 +15,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       {mode === "signup" ? (
         <>
           <label className="block">
-            <span className="archive-label mb-2 block">Display name</span>
+            <span className="archive-label mb-2 block text-[#171512]">Display name</span>
             <input
               className="field"
               name="displayName"
@@ -26,7 +26,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
           </label>
 
           <label className="block">
-            <span className="archive-label mb-2 block">Username</span>
+            <span className="archive-label mb-2 block text-[#171512]">Username</span>
             <input
               className="field"
               name="username"
@@ -39,7 +39,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       ) : null}
 
       <label className="block">
-        <span className="archive-label mb-2 block">Email</span>
+        <span className="archive-label mb-2 block text-[#171512]">Email</span>
         <input
           className="field"
           name="email"
@@ -51,7 +51,7 @@ export default function AuthForm({ mode }: { mode: "login" | "signup" }) {
       </label>
 
       <label className="block">
-        <span className="archive-label mb-2 block">Password</span>
+        <span className="archive-label mb-2 block text-[#171512]">Password</span>
         <input
           className="field"
           name="password"

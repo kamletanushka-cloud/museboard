@@ -15,30 +15,30 @@ export default async function Nav() {
   }
 
   return (
-    <header className="mx-auto w-full max-w-7xl px-4 pt-5 sm:px-6 lg:px-8">
-      <div className="flex flex-wrap items-end justify-between gap-4">
+    <header className="mx-auto w-full max-w-7xl px-4 pt-3 sm:px-6 sm:pt-5 lg:px-8">
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between sm:gap-4">
         <Link href="/" className="leading-none">
           <span className="archive-label block text-[#b3122f]">
             Digital archive · Est. 2026
           </span>
-          <span className="chrome-script font-script-display block text-6xl leading-[0.9] sm:text-7xl">
+          <span className="chrome-script font-script-display block text-5xl leading-[0.9] sm:text-7xl">
             Museboard
           </span>
         </Link>
 
-        <nav className="flex flex-wrap items-end gap-2">
-          <Link href="/" className="folder-tab px-4 py-3 text-sm font-bold">
+        <nav className="-mx-4 flex items-end gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:gap-2 sm:overflow-visible sm:px-0 sm:pb-0">
+          <Link href="/" className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm">
             Gallery
           </Link>
           <Link
             href="/collections"
-            className="folder-tab px-4 py-3 text-sm font-bold"
+            className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm"
           >
             Collections
           </Link>
           <Link
             href="/upload"
-            className="folder-tab px-4 py-3 text-sm font-bold text-[#b3122f]"
+            className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm text-[#b3122f]"
           >
             + Add a muse
           </Link>
@@ -47,14 +47,14 @@ export default async function Nav() {
             <>
               <Link
                 href="/profile"
-                className="folder-tab px-4 py-3 text-sm font-bold"
+                className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm"
               >
                 {profile.display_name}
               </Link>
               <form action={signOut}>
                 <button
                   type="submit"
-                  className="folder-tab px-4 py-3 text-sm font-bold"
+                  className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm"
                 >
                   Sign out
                 </button>
@@ -64,13 +64,13 @@ export default async function Nav() {
             <>
               <Link
                 href="/login"
-                className="folder-tab px-4 py-3 text-sm font-bold"
+                className="folder-tab whitespace-nowrap px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm"
               >
                 Sign in
               </Link>
               <Link
                 href="/signup"
-                className="folder-tab bg-[#171512] px-4 py-3 text-sm font-bold text-[#fffaf1]"
+                className="folder-tab whitespace-nowrap bg-[#171512] px-3 py-2 text-xs font-bold sm:px-4 sm:py-3 sm:text-sm text-[#fffaf1]"
               >
                 Join
               </Link>

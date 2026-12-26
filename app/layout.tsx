@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Pinyon_Script, DM_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -26,6 +26,11 @@ const mono = IBM_Plex_Mono({
   variable: "--font-mono",
   weight: ["400", "500", "600"],
 });
+
+export const viewport: Viewport = {
+  colorScheme: "light",
+  themeColor: "#f6f0e6",
+};
 
 export const metadata: Metadata = {
   title: "Museboard — A moodboard for your muses",
