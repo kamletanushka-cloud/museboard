@@ -373,3 +373,9 @@ button {
   .binder-page .archive-label, .binder-page span, .binder-page a { color: #fffaf1 !important; }
   .green-archive .archive-label, .green-archive span { color: #fffaf1 !important; }
 }
+
+@media (prefers-color-scheme: dark) {
+  .binder-page .archive-label { color: #ff8fab !important; }
+  .green-archive h1, .green-archive h2 { color: #b3122f !important; }
+  .green-archive p, .green-archive .archive-label, .green-archive span { color: #3d2c1e !important; }
+}
