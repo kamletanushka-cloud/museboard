@@ -354,3 +354,8 @@ button {
     left: 10px;
   }
 }
+/* Phone dark-mode hardening: explicit solid surfaces */
+.binder-page { background-color: #fffaf1 !important; color: #171512 !important; }
+.paper-panel { background-color: #fffaf1 !important; color: #171512 !important; }
+.green-archive { background-color: #213b2a !important; color: #fffaf1 !important; }
+.blush-archive { background-color: #f3c6d3 !important; color: #171512 !important; }
